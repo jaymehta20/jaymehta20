@@ -6,6 +6,7 @@
 </a></p>
 
 I made **[Shlorp](https://getshlorp.vercel.app)**, a shared clipboard for Mac, Windows, Linux and Android.
-Copy here, paste there, straight over your own Wi-Fi. No account, no server. Free and open source.
+Copy here, paste there. Files and folders of any size too, as fast as your Wi-Fi can go.
+No account, no server. Free and open source.
 
 [Get Shlorp](https://getshlorp.vercel.app) · [Read the code](https://github.com/jaymehta20/shlorp) · [Tell me what breaks](https://github.com/jaymehta20/shlorp/issues/new/choose)
