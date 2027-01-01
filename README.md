@@ -1,9 +1,9 @@
-<a href="https://getshlorp.vercel.app">
+<p><a href="https://getshlorp.vercel.app">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="night.svg">
     <img src="day.svg" width="100%" alt="An address copied on a Mac lands on a phone, ready to paste.">
   </picture>
-</a>
+</a></p>
 
 I made **[Shlorp](https://getshlorp.vercel.app)**, a shared clipboard for Mac, Windows, Linux and Android.
 Copy here, paste there, straight over your own Wi-Fi. No account, no server. Free and open source.
