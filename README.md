@@ -1,7 +1,7 @@
 <p><a href="https://getshlorp.vercel.app">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="night.svg">
-    <img src="day.svg" width="100%" alt="An address copied on a Mac lands on a phone, ready to paste.">
+    <img src="day.svg" width="100%" alt="An address copied on a Mac lands on a phone, and then a film does too.">
   </picture>
 </a></p>
 
